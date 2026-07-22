@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="ar">شركة ريادة الأماكن للاستثمار | الرواد في قطاع الضيافة والنقل بمكة والمدينة</title>
+    <title class="en">Riyadah Al-Amaken for Investment | Leaders in Hospitality & Transport in Makkah & Madinah</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="شركة ريادة الأماكن للاستثمار هي شركة سعودية رائدة في إدارة وتشغيل الفنادق القريبة من الحرم المكي والمدينة المنورة ونقل الحجاج والمعتمرين وتوفير خدمات الإعاشة الراقية منذ عام 2017م.">
+    <meta name="keywords" content="ريادة الأماكن, إدارة الفنادق مكة, تشغيل فنادق مكة, نقل الحجاج, باصات معتمرين, فنادق المدينة المنورة, ضيافة حجاج, استثمار فندقي">
+    <meta name="author" content="شركة ريادة الأماكن للاستثمار">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="شركة ريادة الأماكن للاستثمار">
+    <meta property="og:description" content="رواد إدارة وتجهيز وتشغيل الفنادق الفاخرة ونقل الحجاج والمعتمرين في مكة المكرمة والمدينة المنورة.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <!-- Brand Logo -->
+            <a href="#" class="logo-area" id="logoLink">
+                <div class="logo-icon-wrapper">
+                    <!-- Concentric Arches Custom Luxury SVG Logo -->
+                    <svg viewBox="0 0 100 100" class="company-logo-svg" alt="Riyadah Al-Amaken Logo">
+                        <defs>
+                            <linearGradient id="hArchGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#6B93C0" />
+                                <stop offset="100%" stop-color="#2B496E" />
+                            </linearGradient>
+                            <linearGradient id="hArchGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#F5DCB7" />
+                                <stop offset="50%" stop-color="#C5A880" />
+                                <stop offset="100%" stop-color="#9A7B54" />
+                            </linearGradient>
+                            <linearGradient id="hArchGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#9BBEE0" />
+                                <stop offset="100%" stop-color="#4B729A" />
+                            </linearGradient>
+                            <filter id="hGoldGlow" x="-20%" y="-20%" width="140%" height="140%">
+                                <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#C5A880" flood-opacity="0.5"/>
+                            </filter>
+                        </defs>
+                        <!-- Outer Arch -->
+                        <path d="M 18 82 L 18 42 A 32 32 0 0 1 82 42 L 82 82" fill="none" stroke="url(#hArchGrad1)" stroke-width="8" stroke-linecap="round"/>
+                        <!-- Middle Arch (Gold Highlighted) -->
+                        <path d="M 32 82 L 32 48 A 18 18 0 0 1 68 48 L 68 82" fill="none" stroke="url(#hArchGrad2)" stroke-width="8" stroke-linecap="round" filter="url(#hGoldGlow)"/>
+                        <!-- Inner Arch -->
+                        <path d="M 46 82 L 46 56 A 4 4 0 0 1 54 56 L 54 82" fill="none" stroke="url(#hArchGrad3)" stroke-width="7" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title ar">شركة ريادة</span>
+                    <span class="logo-title en">Riyadah Company</span>
+                    <span class="logo-subtitle ar">الأماكن للاستثمار</span>
+                    <span class="logo-subtitle en">Al-Amaken Investment</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li>
+                        <a href="#hero" class="nav-link active">
+                            <span class="ar">الرئيسية</span>
+                            <span class="en">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#about" class="nav-link">
+                            <span class="ar">نبذة عن الشركة</span>
+                            <span class="en">Overview</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#vision" class="nav-link">
+                            <span class="ar">رؤيتنا</span>
+                            <span class="en">Vision</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#sectors" class="nav-link">
+                            <span class="ar">قطاعاتنا</span>
+                            <span class="en">Sectors</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#hotels" onclick="openHotelsModal()" class="nav-link hotels-nav-link">
+                            <span class="ar">استعرض محفظة فنادقنا</span>
+                            <span class="en">Explore Our Hotels</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#team" class="nav-link">
+                            <span class="ar">فريق العمل</span>
+                            <span class="en">Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="nav-link contact-btn">
+                            <span class="ar">اتصل بنا</span>
+                            <span class="en">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Language & Menu Toggles -->
+            <div class="header-actions">
+                <button class="lang-switch-btn" id="langSwitch" aria-label="Switch Language">
+                    <span class="ar">EN</span>
+                    <span class="en">العربية</span>
+                </button>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: linear-gradient(rgba(10, 17, 24, 0.65), rgba(10, 17, 24, 0.85)), url('assets/hero_makkah.jpg');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(10, 17, 24, 0.65), rgba(10, 17, 24, 0.85)), url('assets/transport_bus.jpg');"></div>
+        </div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-wrapper fade-in">
+                    <span class="hero-badge ar">تأسست عام 2017 م</span>
+                    <span class="hero-badge en">Established in 2017 G</span>
+                </div>
+                <h1 class="hero-title fade-in">
+                    <span class="ar">ريادة في إدارة الفنادق الفاخرة ونقل الحجاج والمعتمرين</span>
+                    <span class="en">Leaders in Luxury Hotel Operations and Pilgrim Logistics</span>
+                </h1>
+                <p class="hero-subtitle fade-in">
+                    <span class="ar">نصنع تجارب ضيافة استثنائية ونرتقي برحلة ضيوف الرحمن في مكة المكرمة والمدينة المنورة بأعلى معايير الجودة العالمية.</span>
+                    <span class="en">Crafting exceptional hospitality experiences and elevating the journey of Guests of Allah in Makkah and Madinah.</span>
+                </p>
+                <div class="hero-buttons fade-in">
+                    <a href="#about" class="btn btn-primary">
+                        <span class="ar">اكتشف ريادتنا</span>
+                        <span class="en">Discover Us</span>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span class="ar">تواصل معنا</span>
+                        <span class="en">Contact Us</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Navigation Dots -->
+        <div class="slider-dots">
+            <span class="dot active" onclick="setSlide(0)"></span>
+            <span class="dot" onclick="setSlide(1)"></span>
+        </div>
+        
+        <!-- Bottom Wave Decorator -->
+        <div class="hero-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,42.4V120H0Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Key Statistics Bar -->
+    <section class="stats-section">
+        <div class="container stats-container">
+            <div class="stats-grid">
+                <div class="stat-item fade-in-up">
+                    <div class="stat-num" data-val="2017">2017</div>
+                    <div class="stat-label">
+                        <span class="ar">عام التأسيس</span>
+                        <span class="en">Year of Foundation</span>
+                    </div>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <div class="stat-num" data-val="12">12+</div>
+                    <div class="stat-label">
+                        <span class="ar">الفنادق والمنشآت</span>
+                        <span class="en">Hotels & Properties</span>
+                    </div>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <div class="stat-num" data-val="20">20+</div>
+                    <div class="stat-label">
+                        <span class="ar">حافلة حديثة مجهزة</span>
+                        <span class="en">Equipped Modern Coaches</span>
+                    </div>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <div class="stat-num" data-val="150">150K+</div>
+                    <div class="stat-label">
+                        <span class="ar">ضيف تم خدمتهم</span>
+                        <span class="en">Guests Welcomed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <div class="about-img-box">
+                        <img src="assets/hero_makkah.jpg" alt="Riyadah Hotel View" class="main-about-img">
+                        <div class="about-img-badge">
+                            <span class="badge-year">9+</span>
+                            <span class="badge-text">
+                                <span class="ar">سنوات تميز</span>
+                                <span class="en">Years of Luxury</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="section-header">
+                        <h2 class="title">
+                            <span class="ar">نبذة عن الشركة</span>
+                            <span class="en">Company Overview</span>
+                        </h2>
+                        <div class="accent-line"></div>
+                    </div>
+                    
+                    <p class="about-desc ar">
+                        تأسست شركة ريادة الأماكن للاستثمار في عام 2017م، كشركة متخصصة في إدارة وتشغيل الفنادق القريبة من الحرم المكي، بهدف توفير تجربة ضيافة راقية للحجاج والمعتمرين.
+                    </p>
+                    <p class="about-desc en">
+                        Riyadah Al-Amaken for Investment was established in 2017 as a specialized company in managing and operating hotels near the Holy Mosque in Makkah, aiming to provide a premium hospitality experience for pilgrims.
+                    </p>
+                    
+                    <p class="about-desc ar">
+                        تركز الشركة على تجهيز الفنادق بأحدث المعدات والديكورات التي تلبي جميع الاحتياجات، بالإضافة إلى تقديم خدمات نقل مريحة عبر حافلات مجهزة لنقل الحجاج والمعتمرين من وإلى الحرم، مع توفير بوفيهات طعام متنوعة تراعي الأذواق والعادات الغذائية لمختلف الجنسيات.
+                    </p>
+                    <p class="about-desc en">
+                        The company focuses on equipping hotels with the latest equipment and decorations that meet all needs, in addition to providing comfortable transportation services via equipped buses to transport pilgrims to and from the Haram, alongside diverse food buffets that respect the tastes and dietary habits of different nationalities.
+                    </p>
+
+                    <p class="about-desc ar">
+                        تلتزم الشركة بمبادئ الابتكار والتطوير المستمر، وتسعى إلى تحسين تجربة الضيافة من خلال الاستثمار في الموارد البشرية والتقنيات الحديثة، وتطبيق أفضل الممارسات المهنية في إدارة وتشغيل الفنادق.
+                    </p>
+                    <p class="about-desc en">
+                        The company is committed to innovation and continuous development, striving to improve the hospitality experience by investing in human resources and modern technologies, applying the best professional practices in hotel management and operation.
+                    </p>
+                    
+                    <div class="feature-bullets">
+                        <div class="bullet-item">
+                            <div class="bullet-icon">
+                                <svg viewBox="0 0 24 24" class="icon-svg"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" fill="var(--color-gold)"/></svg>
+                            </div>
+                            <span class="bullet-text">
+                                <span class="ar">تشغيل فندقي بمعايير عالمية</span>
+                                <span class="en">World-class Hotel Operations</span>
+                            </span>
+                        </div>
+                        <div class="bullet-item">
+                            <div class="bullet-icon">
+                                <svg viewBox="0 0 24 24" class="icon-svg"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" fill="var(--color-gold)"/></svg>
+                            </div>
+                            <span class="bullet-text">
+                                <span class="ar">نقل لوجيستي متطور آمن</span>
+                                <span class="en">Safe & Advanced Logistic Transport</span>
+                            </span>
+                        </div>
+                        <div class="bullet-item">
+                            <div class="bullet-icon">
+                                <svg viewBox="0 0 24 24" class="icon-svg"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" fill="var(--color-gold)"/></svg>
+                            </div>
+                            <span class="bullet-text">
+                                <span class="ar">إعاشة وبوفيهات طعام فاخرة</span>
+                                <span class="en">Luxury Catering & Dining Buffets</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision, Mission & Values -->
+    <section id="vision" class="vision-section scroll-reveal">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle">
+                    <span class="ar">تطلعاتنا وقيمنا</span>
+                    <span class="en">Our Aspirations & Values</span>
+                </span>
+                <h2 class="title text-white">
+                    <span class="ar">الرؤية الاستراتيجية والقيم</span>
+                    <span class="en">Strategic Vision & Values</span>
+                </h2>
+                <div class="accent-line center"></div>
+            </div>
+
+            <!-- Vision and Future Expansion Grid -->
+            <div class="vision-grid">
+                <div class="vision-card card-primary">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" class="gold-icon"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/></svg>
+                    </div>
+                    <h3 class="card-title">
+                        <span class="ar">رؤية الشركة</span>
+                        <span class="en">Company Vision</span>
+                    </h3>
+                    <p class="card-text ar">
+                        نهدف لأن نكون الخيار الأول والأبرز للحجاج والمعتمرين من مختلف أنحاء العالم، من خلال توفير إقامة مريحة وخدمات شاملة تلبي توقعاتهم وتتجاوزها، مع التركيز على الموقع الاستراتيجي القريب من الحرم المكي لضمان تجربة روحانية فريدة.
+                    </p>
+                    <p class="card-text en">
+                        We aim to be the first and most prominent choice for pilgrims from around the world by providing comfortable accommodation and comprehensive services that meet and exceed their expectations, focusing on strategic locations near the Holy Mosque in Makkah to ensure a unique spiritual experience.
+                    </p>
+                </div>
+
+                <div class="vision-card card-dark">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" class="gold-icon"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/></svg>
+                    </div>
+                    <h3 class="card-title">
+                        <span class="ar">التوسع والمستقبل</span>
+                        <span class="en">Future Expansion</span>
+                    </h3>
+                    <p class="card-text ar">
+                        نسعى خلال السنوات المقبلة إلى توسيع نشاطنا في قطاع الضيافة عبر افتتاح فنادق جديدة في المدينة المنورة، إلى جانب تأسيس شركة متخصصة للعمرة وشركة للنقل، لتقديم منظومة متكاملة من الخدمات التي تغطي رحلة ضيوف الرحمن منذ وصولهم وحتى مغادرتهم.
+                    </p>
+                    <p class="card-text en">
+                        We seek in the coming years to expand our hospitality sector by opening new hotels in Madinah, alongside establishing a specialized Umrah company and a transportation company, to provide an integrated ecosystem of services covering the journey of the Guests of Allah from arrival to departure.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Company Values Grid -->
+            <div class="values-title-wrapper">
+                <h3 class="values-header">
+                    <span class="ar">القيم التي تحكم أعمالنا</span>
+                    <span class="en">The Values that Guide Us</span>
+                </h3>
+            </div>
+            
+            <div class="values-grid">
+                <!-- Value 1 -->
+                <div class="value-item-card">
+                    <div class="value-number">01</div>
+                    <h4 class="value-title">
+                        <span class="ar">خدمة ضيوف الرحمن</span>
+                        <span class="en">Serving Guests of Allah</span>
+                    </h4>
+                    <p class="value-desc ar">نضع راحة الحجاج والمعتمرين في مقدمة أولوياتنا، ونسعى لتقديم تجربة تليق بقدسية المكان والزمان.</p>
+                    <p class="value-desc en">We place the comfort of pilgrims at the forefront of our priorities, striving to offer an experience worthy of the holy sanctuary.</p>
+                </div>
+                <!-- Value 2 -->
+                <div class="value-item-card">
+                    <div class="value-number">02</div>
+                    <h4 class="value-title">
+                        <span class="ar">الجودة والتميز</span>
+                        <span class="en">Quality & Excellence</span>
+                    </h4>
+                    <p class="value-desc ar">نلتزم بأعلى معايير الجودة في الخدمات الفندقية والضيافة، مع تحسين مستمر في الأداء.</p>
+                    <p class="value-desc en">We commit to the highest standards of quality in hotel and hospitality services, with continuous performance improvement.</p>
+                </div>
+                <!-- Value 3 -->
+                <div class="value-item-card">
+                    <div class="value-number">03</div>
+                    <h4 class="value-title">
+                        <span class="ar">الموثوقية</span>
+                        <span class="en">Reliability & Trust</span>
+                    </h4>
+                    <p class="value-desc ar">نحرص على بناء علاقة ثقة طويلة الأمد مع عملائنا وشركائنا من خلال الالتزام والشفافية.</p>
+                    <p class="value-desc en">We focus on building long-term trust with our clients and partners through integrity, commitment, and absolute transparency.</p>
+                </div>
+                <!-- Value 4 -->
+                <div class="value-item-card">
+                    <div class="value-number">04</div>
+                    <h4 class="value-title">
+                        <span class="ar">الابتكار والتطوير</span>
+                        <span class="en">Innovation & Growth</span>
+                    </h4>
+                    <p class="value-desc ar">نؤمن بأهمية التطوير المستمر واعتماد أحدث التقنيات لتحسين تجربة الضيوف والارتقاء بالأداء.</p>
+                    <p class="value-desc en">We believe in continuous development and adopting the latest technologies to enhance guest experience and operations.</p>
+                </div>
+                <!-- Value 5 -->
+                <div class="value-item-card">
+                    <div class="value-number">05</div>
+                    <h4 class="value-title">
+                        <span class="ar">العمل بروح الفريق</span>
+                        <span class="en">Teamwork & Synergy</span>
+                    </h4>
+                    <p class="value-desc ar">نعتبر موظفينا أساس نجاحنا، ونعمل على خلق بيئة عمل إيجابية تعزز التعاون والإبداع المشترك.</p>
+                    <p class="value-desc en">We consider our employees the cornerstone of our success, fostering a collaborative, positive and creative workspace.</p>
+                </div>
+                <!-- Value 6 -->
+                <div class="value-item-card">
+                    <div class="value-number">06</div>
+                    <h4 class="value-title">
+                        <span class="ar">التوسع المستدام</span>
+                        <span class="en">Sustainable Expansion</span>
+                    </h4>
+                    <p class="value-desc ar">نخطط لنمو مدروس يضمن تقديم خدمات متكاملة تشمل الضيافة، العمرة، والنقل على المدى الطويل.</p>
+                    <p class="value-desc en">We plan logical and calculated growth that ensures integrated services spanning hospitality, Umrah, and logistics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sectors & Services -->
+    <section id="sectors" class="sectors-section scroll-reveal">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle">
+                    <span class="ar">مجالات الاستثمار</span>
+                    <span class="en">Investment Areas</span>
+                </span>
+                <h2 class="title">
+                    <span class="ar">قطاعاتنا وخدماتنا الرئيسية</span>
+                    <span class="en">Our Core Sectors & Services</span>
+                </h2>
+                <div class="accent-line center"></div>
+            </div>
+
+            <div class="sectors-grid">
+                <!-- Sector 1: Hotel Management -->
+                <div class="sector-card">
+                    <div class="sector-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="Hotel Operations">
+                        <div class="sector-overlay"></div>
+                    </div>
+                    <div class="sector-info">
+                        <div class="sector-icon-box">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M7 14c-1.66 0-3 1.34-3 3v4h2v-4c0-.55.45-1 1-1h10c.55 0 1 .45 1 1v4h2v-4c0-1.66-1.34-3-3-3H7zm5-11C8.13 3 5 6.13 5 10c0 3.13 1.86 5.82 4.5 7h5c2.64-1.18 4.5-3.87 4.5-7 0-3.87-3.13-7-7-7z" fill="var(--color-gold)"/></svg>
+                        </div>
+                        <h3 class="sector-title">
+                            <span class="ar">إدارة وتشغيل الفنادق</span>
+                            <span class="en">Hotel Management & Operations</span>
+                        </h3>
+                        <p class="sector-text ar">
+                            ندير ونشغل نخبة من الفنادق الراقية القريبة من الحرم المكي الشريف والمنطقة المركزية، مجهزين إياها بأفخر الديكورات لتقديم تجربة إقامة استثنائية.
+                        </p>
+                        <p class="sector-text en">
+                            We manage and operate premium hotels near the Holy Mosque in Makkah and central districts, fully equipped to deliver a grand lodging experience.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sector 2: Transport -->
+                <div class="sector-card">
+                    <div class="sector-img-wrapper">
+                        <img src="assets/transport_bus.jpg" alt="Transportation Logistics">
+                        <div class="sector-overlay"></div>
+                    </div>
+                    <div class="sector-info">
+                        <div class="sector-icon-box">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z" fill="var(--color-gold)"/></svg>
+                        </div>
+                        <h3 class="sector-title">
+                            <span class="ar">نقل الحجاج والمعتمرين</span>
+                            <span class="en">Pilgrim Transportation & Logistics</span>
+                        </h3>
+                        <p class="sector-text ar">
+                            نمتلك ونشغل أسطولاً حديثاً ومجهزاً من الحافلات الفاخرة المخصصة لنقل الحجاج والمعتمرين من المنافذ والمطارات وإلى الفنادق والحرم بأعلى درجات السلامة والأمان.
+                        </p>
+                        <p class="sector-text en">
+                            We own and operate a modern fleet of premium buses dedicated to transporting Hajj and Umrah pilgrims from airports and terminals to hotels and the Grand Mosque with peak safety.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sector 3: Food & Catering -->
+                <div class="sector-card">
+                    <div class="sector-img-wrapper">
+                        <div class="placeholder-img-bg" style="background-image: linear-gradient(rgba(10, 17, 24, 0.4), rgba(10, 17, 24, 0.8)), url('assets/hero_makkah.jpg'); filter: hue-rotate(15deg) contrast(1.1); height: 100%; background-size: cover;"></div>
+                        <div class="sector-overlay"></div>
+                    </div>
+                    <div class="sector-info">
+                        <div class="sector-icon-box">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-10.03C11.34 11.84 13 10.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z" fill="var(--color-gold)"/></svg>
+                        </div>
+                        <h3 class="sector-title">
+                            <span class="ar">خدمات الإعاشة والتموين</span>
+                            <span class="en">Catering & Dining Services</span>
+                        </h3>
+                        <p class="sector-text ar">
+                            نقدم خدمات إعاشة وبوفيهات طعام متكاملة ومتنوعة داخل الفنادق التابعة لنا، مجهزة بأيدي أمهر الطهاة لتلبي الأذواق والعادات الغذائية المتباينة لضيوفنا من شتى بلدان العالم.
+                        </p>
+                        <p class="sector-text en">
+                            We provide catering and comprehensive dining buffets inside our hotels, managed by top chefs to suit the diverse cultures and dietary preferences of our global pilgrims.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Hotels Showcase Section (All 10 Hotels) -->
+    <section id="hotels" class="hotels-section scroll-reveal">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle">
+                    <span class="ar">محفظة الضيافة الفندقية</span>
+                    <span class="en">Hospitality Portfolio</span>
+                </span>
+                <h2 class="title">
+                    <span class="ar">فنادق شركة ريادة الأماكن للاستثمار</span>
+                    <span class="en">Riyadah Al-Amaken Hotels Portfolio</span>
+                </h2>
+                <p class="desc">
+                    <span class="ar">نعتز بتشغيل وإدارة نخبة من أرق الفنادق وأقربها للحرم المكي الشريف والمنطقة المركزية بمكة المكرمة</span>
+                    <span class="en">Proudly operating and managing top-tier hotels near Al-Masjid Al-Haram in Makkah</span>
+                </p>
+                <div class="accent-line center"></div>
+            </div>
+
+            <div class="hotels-grid">
+                <!-- 1. فندق بيسان الفندقي -->
+                <div class="hotel-card">
+                    <div class="hotel-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="فندق بيسان الفندقي">
+                        <span class="hotel-tag ar">المنطقة المركزية</span>
+                        <span class="hotel-tag en">Central District</span>
+                    </div>
+                    <div class="hotel-card-body">
+                        <h3 class="hotel-name">
+                            <span class="ar">فندق بيسان الفندقي</span>
+                            <span class="en">Baisan Hotel</span>
+                        </h3>
+                        <p class="hotel-location">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            <span class="ar">مكة المكرمة - قرب الحرم المكي</span>
+                            <span class="en">Makkah - Near Holy Haram</span>
+                        </p>
+                        <ul class="hotel-features">
+                            <li><span class="ar">غرف عائلية واسعة وفاخرة</span><span class="en">Spacious & Luxury Family Rooms</span></li>
+                            <li><span class="ar">مطاعم واستراحات</span><span class="en">Restaurants & Lounges</span></li>
+                        </ul>
+                        <button class="btn btn-primary btn-sm btn-block" onclick="inquireHotel('فندق بيسان الفندقي')">
+                            <span class="ar">حجز واستفسار</span>
+                            <span class="en">Inquire & Book</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. فندق بيسان الذهبي -->
+                <div class="hotel-card">
+                    <div class="hotel-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="فندق بيسان الذهبي" style="filter: sepia(0.2) saturate(1.2);">
+                        <span class="hotel-tag ar">المنطقة المركزية</span>
+                        <span class="hotel-tag en">Central District</span>
+                    </div>
+                    <div class="hotel-card-body">
+                        <h3 class="hotel-name">
+                            <span class="ar">فندق بيسان الذهبي</span>
+                            <span class="en">Baisan Gold Hotel</span>
+                        </h3>
+                        <p class="hotel-location">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            <span class="ar">مكة المكرمة - قرب الحرم المكي</span>
+                            <span class="en">Makkah - Near Holy Haram</span>
+                        </p>
+                        <ul class="hotel-features">
+                            <li><span class="ar">غرف عائلية واسعة وفاخرة</span><span class="en">Spacious & Luxury Family Rooms</span></li>
+                            <li><span class="ar">مطاعم واستراحات</span><span class="en">Restaurants & Lounges</span></li>
+                        </ul>
+                        <button class="btn btn-primary btn-sm btn-block" onclick="inquireHotel('فندق بيسان الذهبي')">
+                            <span class="ar">حجز واستفسار</span>
+                            <span class="en">Inquire & Book</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 3. فندق بيسان الفضي -->
+                <div class="hotel-card">
+                    <div class="hotel-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="فندق بيسان الفضي" style="filter: contrast(1.1) brightness(0.95);">
+                        <span class="hotel-tag ar">المنطقة المركزية</span>
+                        <span class="hotel-tag en">Central District</span>
+                    </div>
+                    <div class="hotel-card-body">
+                        <h3 class="hotel-name">
+                            <span class="ar">فندق بيسان الفضي</span>
+                            <span class="en">Baisan Silver Hotel</span>
+                        </h3>
+                        <p class="hotel-location">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            <span class="ar">مكة المكرمة - قرب الحرم المكي</span>
+                            <span class="en">Makkah - Near Holy Haram</span>
+                        </p>
+                        <ul class="hotel-features">
+                            <li><span class="ar">غرف عائلية واسعة وفاخرة</span><span class="en">Spacious & Luxury Family Rooms</span></li>
+                            <li><span class="ar">مطاعم واستراحات</span><span class="en">Restaurants & Lounges</span></li>
+                        </ul>
+                        <button class="btn btn-primary btn-sm btn-block" onclick="inquireHotel('فندق بيسان الفضي')">
+                            <span class="ar">حجز واستفسار</span>
+                            <span class="en">Inquire & Book</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 4. فندق بيسان تسعه -->
+                <div class="hotel-card">
+                    <div class="hotel-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="فندق بيسان تسعه" style="filter: hue-rotate(-10deg);">
+                        <span class="hotel-tag ar">المنطقة المركزية</span>
+                        <span class="hotel-tag en">Central District</span>
+                    </div>
+                    <div class="hotel-card-body">
+                        <h3 class="hotel-name">
+                            <span class="ar">فندق بيسان تسعه</span>
+                            <span class="en">Baisan 9 Hotel</span>
+                        </h3>
+                        <p class="hotel-location">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            <span class="ar">مكة المكرمة - قرب الحرم المكي</span>
+                            <span class="en">Makkah - Near Holy Haram</span>
+                        </p>
+                        <ul class="hotel-features">
+                            <li><span class="ar">غرف عائلية واسعة وفاخرة</span><span class="en">Spacious & Luxury Family Rooms</span></li>
+                            <li><span class="ar">مطاعم واستراحات</span><span class="en">Restaurants & Lounges</span></li>
+                        </ul>
+                        <button class="btn btn-primary btn-sm btn-block" onclick="inquireHotel('فندق بيسان تسعه')">
+                            <span class="ar">حجز واستفسار</span>
+                            <span class="en">Inquire & Book</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 5. فندق بيسان عشرة -->
+                <div class="hotel-card">
+                    <div class="hotel-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="فندق بيسان عشرة" style="filter: hue-rotate(10deg);">
+                        <span class="hotel-tag ar">المنطقة المركزية</span>
+                        <span class="hotel-tag en">Central District</span>
+                    </div>
+                    <div class="hotel-card-body">
+                        <h3 class="hotel-name">
+                            <span class="ar">فندق بيسان عشرة</span>
+                            <span class="en">Baisan 10 Hotel</span>
+                        </h3>
+                        <p class="hotel-location">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            <span class="ar">مكة المكرمة - قرب الحرم المكي</span>
+                            <span class="en">Makkah - Near Holy Haram</span>
+                        </p>
+                        <ul class="hotel-features">
+                            <li><span class="ar">غرف عائلية واسعة وفاخرة</span><span class="en">Spacious & Luxury Family Rooms</span></li>
+                            <li><span class="ar">مطاعم واستراحات</span><span class="en">Restaurants & Lounges</span></li>
+                        </ul>
+                        <button class="btn btn-primary btn-sm btn-block" onclick="inquireHotel('فندق بيسان عشرة')">
+                            <span class="ar">حجز واستفسار</span>
+                            <span class="en">Inquire & Book</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 6. فندق بيسان الماسي -->
+                <div class="hotel-card">
+                    <div class="hotel-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="فندق بيسان الماسي" style="filter: saturate(1.3) contrast(1.05);">
+                        <span class="hotel-tag ar">المنطقة المركزية</span>
+                        <span class="hotel-tag en">Central District</span>
+                    </div>
+                    <div class="hotel-card-body">
+                        <h3 class="hotel-name">
+                            <span class="ar">فندق بيسان الماسي</span>
+                            <span class="en">Baisan Diamond Hotel</span>
+                        </h3>
+                        <p class="hotel-location">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            <span class="ar">مكة المكرمة - قرب الحرم المكي</span>
+                            <span class="en">Makkah - Near Holy Haram</span>
+                        </p>
+                        <ul class="hotel-features">
+                            <li><span class="ar">غرف عائلية واسعة وفاخرة</span><span class="en">Spacious & Luxury Family Rooms</span></li>
+                            <li><span class="ar">مطاعم واستراحات</span><span class="en">Restaurants & Lounges</span></li>
+                        </ul>
+                        <button class="btn btn-primary btn-sm btn-block" onclick="inquireHotel('فندق بيسان الماسي')">
+                            <span class="ar">حجز واستفسار</span>
+                            <span class="en">Inquire & Book</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 7. فندق بيسان العزيزية -->
+                <div class="hotel-card">
+                    <div class="hotel-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="فندق بيسان العزيزية" style="filter: brightness(0.95);">
+                        <span class="hotel-tag ar">حي العزيزية</span>
+                        <span class="hotel-tag en">Al-Aziziyah District</span>
+                    </div>
+                    <div class="hotel-card-body">
+                        <h3 class="hotel-name">
+                            <span class="ar">فندق بيسان العزيزية</span>
+                            <span class="en">Baisan Al-Aziziyah Hotel</span>
+                        </h3>
+                        <p class="hotel-location">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            <span class="ar">مكة المكرمة - حي العزيزية</span>
+                            <span class="en">Makkah - Al-Aziziyah District</span>
+                        </p>
+                        <ul class="hotel-features">
+                            <li><span class="ar">مطاعم واستراحات</span><span class="en">Restaurants & Lounges</span></li>
+                            <li><span class="ar">حافلات نقل</span><span class="en">Shuttle Transport Buses</span></li>
+                        </ul>
+                        <button class="btn btn-primary btn-sm btn-block" onclick="inquireHotel('فندق بيسان العزيزية')">
+                            <span class="ar">حجز واستفسار</span>
+                            <span class="en">Inquire & Book</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 8. فندق واحة نزل الخليل -->
+                <div class="hotel-card">
+                    <div class="hotel-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="فندق واحة نزل الخليل" style="filter: sepia(0.15);">
+                        <span class="hotel-tag ar">المنطقة المركزية</span>
+                        <span class="hotel-tag en">Central District</span>
+                    </div>
+                    <div class="hotel-card-body">
+                        <h3 class="hotel-name">
+                            <span class="ar">فندق واحة نزل الخليل</span>
+                            <span class="en">Wahat Nuzul Al-Khaleel Hotel</span>
+                        </h3>
+                        <p class="hotel-location">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            <span class="ar">مكة المكرمة - قرب الحرم المكي</span>
+                            <span class="en">Makkah - Near Holy Haram</span>
+                        </p>
+                        <ul class="hotel-features">
+                            <li><span class="ar">غرف عائلية واسعة وفاخرة</span><span class="en">Spacious & Luxury Family Rooms</span></li>
+                            <li><span class="ar">مطاعم واستراحات</span><span class="en">Restaurants & Lounges</span></li>
+                        </ul>
+                        <button class="btn btn-primary btn-sm btn-block" onclick="inquireHotel('فندق واحة نزل الخليل')">
+                            <span class="ar">حجز واستفسار</span>
+                            <span class="en">Inquire & Book</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 9. فندق واحة نزل 2 -->
+                <div class="hotel-card">
+                    <div class="hotel-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="فندق واحة نزل 2" style="filter: contrast(1.15);">
+                        <span class="hotel-tag ar">المنطقة المركزية</span>
+                        <span class="hotel-tag en">Central District</span>
+                    </div>
+                    <div class="hotel-card-body">
+                        <h3 class="hotel-name">
+                            <span class="ar">فندق واحة نزل 2</span>
+                            <span class="en">Wahat Nuzul 2 Hotel</span>
+                        </h3>
+                        <p class="hotel-location">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            <span class="ar">مكة المكرمة - قرب الحرم المكي</span>
+                            <span class="en">Makkah - Near Holy Haram</span>
+                        </p>
+                        <ul class="hotel-features">
+                            <li><span class="ar">غرف عائلية واسعة وفاخرة</span><span class="en">Spacious & Luxury Family Rooms</span></li>
+                            <li><span class="ar">مطاعم واستراحات</span><span class="en">Restaurants & Lounges</span></li>
+                        </ul>
+                        <button class="btn btn-primary btn-sm btn-block" onclick="inquireHotel('فندق واحة نزل 2')">
+                            <span class="ar">حجز واستفسار</span>
+                            <span class="en">Inquire & Book</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 10. فندق بيسان الهجرة -->
+                <div class="hotel-card">
+                    <div class="hotel-img-wrapper">
+                        <img src="assets/hero_makkah.jpg" alt="فندق بيسان الهجرة" style="filter: hue-rotate(15deg);">
+                        <span class="hotel-tag ar">المنطقة المركزية</span>
+                        <span class="hotel-tag en">Central District</span>
+                    </div>
+                    <div class="hotel-card-body">
+                        <h3 class="hotel-name">
+                            <span class="ar">فندق بيسان الهجرة</span>
+                            <span class="en">Baisan Al-Hijrah Hotel</span>
+                        </h3>
+                        <p class="hotel-location">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            <span class="ar">مكة المكرمة - قرب الحرم المكي</span>
+                            <span class="en">Makkah - Near Holy Haram</span>
+                        </p>
+                        <ul class="hotel-features">
+                            <li><span class="ar">غرف عائلية واسعة وفاخرة</span><span class="en">Spacious & Luxury Family Rooms</span></li>
+                            <li><span class="ar">مطاعم واستراحات</span><span class="en">Restaurants & Lounges</span></li>
+                        </ul>
+                        <button class="btn btn-primary btn-sm btn-block" onclick="inquireHotel('فندق بيسان الهجرة')">
+                            <span class="ar">حجز واستفسار</span>
+                            <span class="en">Inquire & Book</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Closing Statement (Board of Directors Quote - Full Width) -->
+            <div class="closing-statement-box">
+                <div class="closing-quote-icon">“</div>
+                <p class="closing-text ar">
+                    إن التزامنا بالريادة وقدرتنا على اقتناص الفرص النوعية، يشكلان المحرك الأساسي لنمونا المستدام ويعكسان طموحنا في ترسيخ مكانتنا كأحد أبرز المستثمرين في قطاع الضيافة على مستوى المملكة.
+                </p>
+                <p class="closing-text en">
+                    Our commitment to leadership and our ability to seize qualitative opportunities constitute the primary engine of our sustainable growth, reflecting our ambition to solidify our position as a leading investor in the Kingdom's hospitality sector.
+                </p>
+                <div class="closing-author">
+                    <span class="ar">مجلس الإدارة، ريادة الأماكن للاستثمار</span>
+                    <span class="en">Board of Directors, Riyadah Al-Amaken</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Executive Team / Management -->
+    <section id="team" class="team-section scroll-reveal">
+        <div class="container">
+            <div class="team-box-wrapper">
+                <div class="section-header center">
+                    <span class="subtitle">
+                        <span class="ar">الكفاءات القيادية</span>
+                        <span class="en">Leadership Competencies</span>
+                    </span>
+                    <h2 class="title">
+                        <span class="ar">الإدارة التنفيذية وفريق العمل</span>
+                        <span class="en">Executive Management & Team</span>
+                    </h2>
+                    <div class="accent-line center"></div>
+                </div>
+
+                <!-- Leadership Grid -->
+                <div class="team-grid">
+                    <!-- General Manager -->
+                    <div class="team-card" onclick="openTeamModal('gm')">
+                        <div class="member-img-box">
+                            <img src="assets/general_manager.jpg" alt="المدير العام">
+                            <div class="member-overlay">
+                                <span class="view-profile-btn">
+                                    <span class="ar">عرض السيرة</span>
+                                    <span class="en">View Bio</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3 class="member-name">
+                                <span class="ar">الأستاذ / يزيد بن حمد الفارس</span>
+                                <span class="en">Mr. Yazeed Bin Hamad Al-Faris</span>
+                            </h3>
+                            <p class="member-title">
+                                <span class="ar">المدير العام ورئيس مجلس الإدارة</span>
+                                <span class="en">General Manager & Board Chairman</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Financial Manager (CFO) -->
+                    <div class="team-card" onclick="openTeamModal('cfo')">
+                        <div class="member-img-box">
+                            <img src="assets/financial_manager.jpg" alt="المدير المالي التنفيذي">
+                            <div class="member-overlay">
+                                <span class="view-profile-btn">
+                                    <span class="ar">عرض السيرة</span>
+                                    <span class="en">View Bio</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3 class="member-name">
+                                <span class="ar">الأستاذ / عمرو محمد يوسف</span>
+                                <span class="en">Mr. Amr Mohammed Yousif</span>
+                            </h3>
+                            <p class="member-title">
+                                <span class="ar">المدير المالي التنفيذي</span>
+                                <span class="en">Chief Financial Officer (CFO)</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Development Manager -->
+                    <div class="team-card" onclick="openTeamModal('dev_manager')">
+                        <div class="member-img-box">
+                            <img src="assets/development_manager.jpg" alt="مدير إدارة التطوير">
+                            <div class="member-overlay">
+                                <span class="view-profile-btn">
+                                    <span class="ar">عرض السيرة</span>
+                                    <span class="en">View Bio</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3 class="member-name">
+                                <span class="ar">الأستاذ / أحمد جمال خليل</span>
+                                <span class="en">Mr. Ahmed Gamal Khalil</span>
+                            </h3>
+                            <p class="member-title">
+                                <span class="ar">مدير إدارة التطوير</span>
+                                <span class="en">Development Manager</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Chief Accountant -->
+                    <div class="team-card" onclick="openTeamModal('chief_accountant')">
+                        <div class="member-img-box">
+                            <img src="assets/accountant_1.jpg" alt="رئيس حسابات">
+                            <div class="member-overlay">
+                                <span class="view-profile-btn">
+                                    <span class="ar">عرض السيرة</span>
+                                    <span class="en">View Bio</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3 class="member-name">
+                                <span class="ar">الأستاذ / جعفر محمد الحسن</span>
+                                <span class="en">Mr. Jafar Mohammed Al-Hassan</span>
+                            </h3>
+                            <p class="member-title">
+                                <span class="ar">رئيس حسابات</span>
+                                <span class="en">Chief Accountant</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Cost & Financial Accountant -->
+                    <div class="team-card" onclick="openTeamModal('cost_accountant')">
+                        <div class="member-img-box">
+                            <img src="assets/accountant_2.jpg" alt="محاسب مالي تكاليف">
+                            <div class="member-overlay">
+                                <span class="view-profile-btn">
+                                    <span class="ar">عرض السيرة</span>
+                                    <span class="en">View Bio</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3 class="member-name">
+                                <span class="ar">الأستاذ / محمد علي عبد الحليم</span>
+                                <span class="en">Mr. Mohammed Ali Abdel-Halim</span>
+                            </h3>
+                            <p class="member-title">
+                                <span class="ar">محاسب مالي تكاليف</span>
+                                <span class="en">Cost & Financial Accountant</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Hotel Management Director -->
+                    <div class="team-card" onclick="openTeamModal('hotel_manager')">
+                        <div class="member-img-box">
+                            <img src="assets/hotel_manager.jpg" alt="مدير إدارة الفنادق">
+                            <div class="member-overlay">
+                                <span class="view-profile-btn">
+                                    <span class="ar">عرض السيرة</span>
+                                    <span class="en">View Bio</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3 class="member-name">
+                                <span class="ar">الأستاذ / خادم حسين</span>
+                                <span class="en">Mr. Khadim Hussain</span>
+                            </h3>
+                            <p class="member-title">
+                                <span class="ar">مدير إدارة الفنادق</span>
+                                <span class="en">Director of Hotel Management</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us & Map -->
+    <section id="contact" class="contact-section scroll-reveal">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle">
+                    <span class="ar">تواصل معنا</span>
+                    <span class="en">Reach Out</span>
+                </span>
+                <h2 class="title">
+                    <span class="ar">يسعدنا تواصلكم ومناقشة شراكتنا</span>
+                    <span class="en">We Are Ready to Connect</span>
+                </h2>
+                <div class="accent-line center"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info and Map -->
+                <div class="contact-info-panel">
+                    <h3 class="info-title">
+                        <span class="ar">معلومات الاتصال</span>
+                        <span class="en">Contact Information</span>
+                    </h3>
+                    <p class="info-desc ar">المكتب الرئيسي يقع بالقرب من المنطقة المركزية للحرم المكي الشريف، نرحب بزيارتكم الكريمة.</p>
+                    <p class="info-desc en">Our head office is situated near the central district of the Grand Mosque in Makkah. We welcome your visits.</p>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--color-gold)"/></svg>
+                            </div>
+                            <div class="info-text">
+                                <span class="ar">المملكة العربية السعودية، مكة المكرمة، حي العزيزية</span>
+                                <span class="en">Al-Aziziyah, Makkah, Kingdom of Saudi Arabia</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" class="icon-svg"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="var(--color-gold)"/></svg>
+                            </div>
+                            <div class="info-text">
+                                <span>ep.makkah@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" class="icon-svg"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="var(--color-gold)"/></svg>
+                            </div>
+                            <div class="info-text" dir="ltr">
+                                <span>+966 50 424 9993</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Google Map Embed -->
+                    <div class="google-map-wrapper">
+                        <iframe 
+                            title="Riyadah Al-Amaken Makkah Location Map"
+                            src="https://maps.google.com/maps?q=Makkah+Al-Aziziyah&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-panel">
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">
+                                <span class="ar">الاسم الكريم</span>
+                                <span class="en">Your Name</span>
+                            </label>
+                            <input type="text" id="name" required placeholder="مثال: عبد الله أحمد" class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">
+                                <span class="ar">البريد الإلكتروني</span>
+                                <span class="en">Email Address</span>
+                            </label>
+                            <input type="email" id="email" required placeholder="example@domain.com" class="form-control">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">
+                                <span class="ar">رقم الجوال</span>
+                                <span class="en">Mobile Number</span>
+                            </label>
+                            <input type="tel" id="phone" required placeholder="+966 50 000 0000" class="form-control">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                <span class="ar">تفاصيل الرسالة أو الاستفسار</span>
+                                <span class="en">Your Message / Inquiry</span>
+                            </label>
+                            <textarea id="message" rows="5" required placeholder="..." class="form-control"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span class="ar">إرسال الرسالة</span>
+                            <span class="en">Send Message</span>
+                        </button>
+                        
+                        <div id="formFeedback" class="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo-area">
+                    <div class="logo-icon-wrapper">
+                        <!-- Concentric Arches Custom Luxury SVG Logo -->
+                        <svg viewBox="0 0 100 100" class="company-logo-svg" alt="Riyadah Al-Amaken Logo">
+                            <defs>
+                                <linearGradient id="fArchGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#6B93C0" />
+                                    <stop offset="100%" stop-color="#2B496E" />
+                                </linearGradient>
+                                <linearGradient id="fArchGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#F5DCB7" />
+                                    <stop offset="50%" stop-color="#C5A880" />
+                                    <stop offset="100%" stop-color="#9A7B54" />
+                                </linearGradient>
+                                <linearGradient id="fArchGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#9BBEE0" />
+                                    <stop offset="100%" stop-color="#4B729A" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Outer Arch -->
+                            <path d="M 18 82 L 18 42 A 32 32 0 0 1 82 42 L 82 82" fill="none" stroke="url(#fArchGrad1)" stroke-width="8" stroke-linecap="round"/>
+                            <!-- Middle Arch -->
+                            <path d="M 32 82 L 32 48 A 18 18 0 0 1 68 48 L 68 82" fill="none" stroke="url(#fArchGrad2)" stroke-width="8" stroke-linecap="round"/>
+                            <!-- Inner Arch -->
+                            <path d="M 46 82 L 46 56 A 4 4 0 0 1 54 56 L 54 82" fill="none" stroke="url(#fArchGrad3)" stroke-width="7" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title ar text-white">شركة ريادة</span>
+                        <span class="logo-title en text-white">Riyadah Company</span>
+                        <span class="logo-subtitle ar">الأماكن للاستثمار</span>
+                        <span class="logo-subtitle en">Al-Amaken Investment</span>
+                    </div>
+                </div>
+                <p class="footer-desc ar">شركة رائدة في إدارة وتشغيل الفنادق في مكة والمدينة ونقل ضيوف الرحمن، تأسست في 2017 م.</p>
+                <p class="footer-desc en">A leading company in hotel operations in Makkah & Madinah and pilgrim transportation, founded in 2017 G.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title">
+                    <span class="ar">روابط سريعة</span>
+                    <span class="en">Quick Links</span>
+                </h4>
+                <ul>
+                    <li><a href="#hero"><span class="ar">الرئيسية</span><span class="en">Home</span></a></li>
+                    <li><a href="#about"><span class="ar">من نحن</span><span class="en">About Us</span></a></li>
+                    <li><a href="#vision"><span class="ar">الرؤية والقيم</span><span class="en">Vision & Values</span></a></li>
+                    <li><a href="#sectors"><span class="ar">القطاعات</span><span class="en">Sectors</span></a></li>
+                    <li><a href="#team"><span class="ar">الإدارة التنفيذية</span><span class="en">Executive Team</span></a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4 class="footer-title">
+                    <span class="ar">النشرة البريدية</span>
+                    <span class="en">Newsletter</span>
+                </h4>
+                <p class="newsletter-text ar">اشترك لتلقي أحدث تقاريرنا الاستثمارية وأخبار التوسع.</p>
+                <p class="newsletter-text en">Subscribe to receive our latest investment reports and expansion news.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="example@domain.com" class="newsletter-input" aria-label="Newsletter email">
+                    <button class="newsletter-btn" aria-label="Subscribe">
+                        <svg viewBox="0 0 24 24" class="icon-svg"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="currentColor"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright ar">
+                    &copy; 2026 شركة ريادة الأماكن للاستثمار. جميع الحقوق محفوظة.
+                </p>
+                <p class="copyright en">
+                    &copy; 2026 Riyadah Al-Amaken for Investment. All Rights Reserved.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" class="social-icon"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter / X">
+                        <svg viewBox="0 0 24 24" class="social-icon"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="currentColor"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Team Member Details Modal (Shared Overlay) -->
+    <div class="team-modal" id="teamModal" onclick="closeTeamModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeTeamModal()" aria-label="Close modal">&times;</button>
+            <div class="modal-body-grid">
+                <div class="modal-image-col">
+                    <img src="" id="modalMemberImg" alt="Member Profile">
+                </div>
+                <div class="modal-info-col">
+                    <span class="modal-role" id="modalMemberRole"></span>
+                    <h3 class="modal-name" id="modalMemberName"></h3>
+                    <div class="accent-line"></div>
+                    <p class="modal-bio ar" id="modalMemberBioAr"></p>
+                    <p class="modal-bio en" id="modalMemberBioEn"></p>
+                    
+                    <div class="modal-contact-details">
+                        <div class="m-contact-item">
+                            <svg viewBox="0 0 24 24" class="icon-svg"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+                            <span id="modalMemberEmail"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Custom JS -->
+    <script src="index.js"></script>
+</body>
+</html>
